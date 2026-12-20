@@ -1,0 +1,8 @@
+{
+  "scope": "协作角色权限层级授权模型 (1=viewer, 2=editor, 3=admin, 4=owner)，强制授权人权限严格高于被授角色，防越权提权。",
+  "domain": "授权人角色与目标角色矩阵共 16 组角色授予验证。",
+  "mutant": [
+    "    if grantor_role <= target_role {",
+    "    if grantor_role < target_role {"
+  ]
+}
