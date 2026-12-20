@@ -1,6 +1,6 @@
 # k-collab-roles
 
-K1903 · 成员角色映射 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1903 · 成员角色映射 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 协作角色权限层级授权模型 (1=viewer, 2=editor, 3=admin, 4=owner)，强制授权人权限严格高于被授角色，防越权提权。
 
@@ -11,7 +11,7 @@ K1903 · 成员角色映射 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import collab_roles;`：
 
 ```sh
-k add kense-labs/k-collab-roles --version "^0.1.0"
+k add kense-labs/k-collab-roles --version "^0.1.1"
 k lock
 k audit
 ```
